@@ -65,7 +65,7 @@ python tools/build_html.py --out 我的總覽.html
 | 第三輪 A | Claude → Codex → Cursor | ⏳ 專用 3dm 完成後，三家各自透過 MCP 驗收模型完整性 |
 | 第三輪 B | Claude → Codex → Cursor | ⏳ 模型完備後，三家各自透過 MCP 重新評估決策；完成多數決收斂後才進實作 |
 
-第二輪採 LoopFlow repo 的 [`v2/docs/前期規劃/資料生態決策表.md`](../../../LoopFlow/v2/docs/前期規劃/資料生態決策表.md) 的三種建議強度（強烈／一般／輕鬆）與裁決規則。**各家只填自己的欄，不代填、不推測他家立場。**
+第二輪採 LoopFlow repo 的 [`v2/docs/_archive/01_前期規劃/資料生態決策表.md`](../../../LoopFlow/v2/docs/_archive/01_前期規劃/資料生態決策表.md) 的三種建議強度（強烈／一般／輕鬆）與裁決規則。**各家只填自己的欄，不代填、不推測他家立場。**
 
 第二輪依 2026-09-23 使用者裁定採**二票多數決**：`QR-01` 採 Codex／Cursor 的版本化 locator，`QR-13` 採 Codex／Cursor 的 Coverage／measurement 雙軸。`QR-15` 只有「不可把不同 token 靜默當同義詞、未定前不得實作」形成兩票以上共識，具體 token 算法仍未形成兩家相同方案。
 
@@ -73,7 +73,7 @@ python tools/build_html.py --out 我的總覽.html
 
 ## 本階段的方法論
 
-2.0 的前期規劃（`v2/docs/前期規劃/`）以文件盤點與雙 AI 討論為主。QTY 的前期評估不同：**所有結論都在實際模型上量過**。
+2.0 的前期規劃（`v2/docs/_archive/01_前期規劃/`）以文件盤點與雙 AI 討論為主。QTY 的前期評估不同：**所有結論都在實際模型上量過**。
 
 專用測試模型：`<LOOPFLOW_QTY_WORKFILES_ROOT>`（目前 `loopflow_qty_3D.3dm`），雙機路徑見工作區根目錄 `工作檔路徑.md`。
 
