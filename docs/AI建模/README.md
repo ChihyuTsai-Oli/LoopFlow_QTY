@@ -13,12 +13,12 @@
 | 階段 | 狀態 |
 |---|---|
 | P1 文件與連線 | 任務書已定案；連線見下表 |
-| **P2 三家草模** | **進行中**：Claude 先做平面，再輪 Codex、Cursor |
+| **P2 三家草模** | **進行中**：Claude 三案平面完成，等使用者審閱；Codex、Cursor 未開始 |
 | P3 評選、P4 細部、P5 交回各產品 | 未開始 |
 
 | AI | Rhino 連線（家中） | Rhino 連線（公司） | 草模檔 |
 |---|---|---|---|
-| Claude | ✅ 2026-12-27 | 未測 | 未建立 |
+| Claude | ✅ 2026-12-27 | 未測 | 平面完成，未建 3D |
 | Codex | ✅ 2026-12-27 | 未測 | 未建立 |
 | Cursor | 已連上，還沒實際讀過 Rhino | 未測 | 未建立 |
 
@@ -44,7 +44,7 @@
 
 | 檔案 | 用途 | AI 可否修改 |
 |---|---|---|
-| `WIP_QTY_AI/QTY_AI_Claude.3dm`、`QTY_AI_Codex.3dm`、`QTY_AI_Cursor.3dm` | 三家草模，尚未建立 | 只能改自己那一份 |
+| `WIP_QTY_AI/QTY_AI_Claude.3dm`、`QTY_AI_Codex.3dm`、`QTY_AI_Cursor.3dm` | 三家草模；目前只有 Claude 的已建立 | 只能改自己那一份 |
 | `WIP_QTY_AI/QTY_AI_Modeling.3dm` | 空白範本：cm、公差 0.1、Rhino 9 | 不可，只供複製 |
 | `WIP_QTY_AI/Addition_Models_Proxy.3dm` | 代理家具、燈具、人物 | 不可，只讀 |
 | `WIP_QTY/ref/` | 風格參考圖 | 不可，只讀 |
