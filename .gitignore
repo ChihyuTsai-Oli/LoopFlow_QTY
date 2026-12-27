@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+
+# AI 建模：各家作業資料夾，做完移到 Dropbox，不進 Git
+/docs/AI建模/Claude/
+/docs/AI建模/Codex/
+/docs/AI建模/Cursor/

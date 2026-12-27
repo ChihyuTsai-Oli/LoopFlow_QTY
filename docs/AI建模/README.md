@@ -36,7 +36,19 @@
    - 別家是「平面進行中」：先問使用者，一次只由一家作業。
 6. 開工時把自己那一格改成「平面進行中」，收工時改成「平面完成，暫停」。
 
-**在使用者說可以互看之前，不要打開別家的東西**，包括 3dm、`方案/` 的說明與平面圖、`scripts/` 的腳本與資料檔，也不要用 `git show`、`git diff` 或全文搜尋讀到它們。檔名帶有別家名稱的都算，例如 `scripts/claude_plan.py`、`方案/Claude_A_平面.png`。不小心看到就告訴使用者。
+### 各家的工作路徑
+
+| AI | 作業中的文件（腳本、說明、平面圖） | 做完後移到（Dropbox） | 3dm |
+|---|---|---|---|
+| Claude | `docs/AI建模/Claude/` | `WIP_QTY_AI/_各家成果/Claude/`（**已移入**） | `WIP_QTY_AI/QTY_AI_Claude.3dm` |
+| Codex | `docs/AI建模/Codex/` | `WIP_QTY_AI/_各家成果/Codex/` | `WIP_QTY_AI/QTY_AI_Codex.3dm` |
+| Cursor | `docs/AI建模/Cursor/` | `WIP_QTY_AI/_各家成果/Cursor/` | `WIP_QTY_AI/QTY_AI_Cursor.3dm` |
+
+- 自己的資料夾還沒有就自行建立，**自己的文件全部放在裡面**，不要散放在別處。
+- 三個作業資料夾都不進 Git，避免下一家從版本紀錄讀到。
+- **做完平面就整個移到 `_各家成果/`**，讓下一家拿到的資料夾是乾淨的。步驟見 [`協作規則.md`](./協作規則.md)「收工」。
+- 共用文件（本資料夾第一層的 `.md`）只寫進度與規則，**不寫自己方案的構想、配置或檔案裡的細節**。
+- **使用者說可以互看之前，不要打開別家的東西**：別家的 3dm、作業資料夾、`_各家成果/`，也不要從 Git 歷史查看。不小心看到就告訴使用者。
 
 ## 4　檔案在哪裡
 
@@ -49,6 +61,7 @@
 | 檔案 | 用途 | AI 可否修改 |
 |---|---|---|
 | `WIP_QTY_AI/QTY_AI_Claude.3dm`、`QTY_AI_Codex.3dm`、`QTY_AI_Cursor.3dm` | 三家草模，都已建立；Codex、Cursor 的目前是空白檔，由此開始 | 只能改自己那一份 |
+| `WIP_QTY_AI/_各家成果/` | 各家做完平面後的文件與腳本 | 只能放入自己那一份，不看別家 |
 | `WIP_QTY_AI/QTY_AI_Modeling.3dm` | 空白範本：cm、公差 0.1、Rhino 9 | 不可，只供複製 |
 | `WIP_QTY_AI/Addition_Models_Proxy.3dm` | 代理家具、燈具、人物 | 不可，只讀 |
 | `WIP_QTY/ref/` | 風格參考圖 | 不可，只讀 |
