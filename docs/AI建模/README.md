@@ -48,7 +48,7 @@
 
 | 檔案 | 用途 | AI 可否修改 |
 |---|---|---|
-| `WIP_QTY_AI/QTY_AI_Claude.3dm`、`QTY_AI_Codex.3dm`、`QTY_AI_Cursor.3dm` | 三家草模；目前只有 Claude 的已建立 | 只能改自己那一份 |
+| `WIP_QTY_AI/QTY_AI_Claude.3dm`、`QTY_AI_Codex.3dm`、`QTY_AI_Cursor.3dm` | 三家草模，都已建立；Codex、Cursor 的目前是空白檔，由此開始 | 只能改自己那一份 |
 | `WIP_QTY_AI/QTY_AI_Modeling.3dm` | 空白範本：cm、公差 0.1、Rhino 9 | 不可，只供複製 |
 | `WIP_QTY_AI/Addition_Models_Proxy.3dm` | 代理家具、燈具、人物 | 不可，只讀 |
 | `WIP_QTY/ref/` | 風格參考圖 | 不可，只讀 |
