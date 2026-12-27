@@ -41,7 +41,7 @@
 | AI | 作業中的文件（腳本、說明、平面圖） | 做完後移到（Dropbox） | 3dm |
 |---|---|---|---|
 | Claude | `docs/AI建模/Claude/` | `WIP_QTY_AI/_各家成果/Claude/`（**已移入**） | `WIP_QTY_AI/QTY_AI_Claude.3dm` |
-| Codex | `docs/AI建模/Codex/` | `WIP_QTY_AI/_各家成果/Codex/`（已核對副本） | `WIP_QTY_AI/QTY_AI_Codex.3dm` |
+| Codex | `docs/AI建模/Codex/` | `WIP_QTY_AI/_各家成果/Codex/`（**已移入**） | `WIP_QTY_AI/QTY_AI_Codex.3dm` |
 | Cursor | `docs/AI建模/Cursor/` | `WIP_QTY_AI/_各家成果/Cursor/` | `WIP_QTY_AI/QTY_AI_Cursor.3dm` |
 
 - 自己的資料夾還沒有就自行建立，**自己的文件全部放在裡面**，不要散放在別處。
