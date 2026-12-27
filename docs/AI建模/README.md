@@ -13,14 +13,14 @@
 | 階段 | 狀態 |
 |---|---|
 | P1 文件與連線 | 任務書已定案；連線見下表 |
-| **P2 三家草模** | 三家平面都完成。**Claude 九案 3D 草模完成**（A～C 加上使用者要求衍生的 D～I）；Codex、Cursor 停在平面 |
+| **P2 三家草模** | 三家平面都完成。**Claude 兩個檔、共十八案 3D 草模完成**（`_1` 是 A～I，`_2` 是由 F、G、I 各衍生三案的 F1～I3）；Codex、Cursor 停在平面 |
 | 使用者接手編輯 | **Claude 草模已交件，可以接手**。AI 不改模型，除非使用者指定 |
 | AI 比對 QTY 需求 | 未開始。使用者通知編輯完成後，AI 唯讀比對，提出調整建議 |
 | P3 評選、P4 細部、P5 交回各產品 | 未開始 |
 
 | AI | Rhino 連線（家中） | Rhino 連線（公司） | 草模檔 |
 |---|---|---|---|
-| Claude | ✅ 2026-12-28 | 未測 | **九案 3D 草模完成**，待使用者接手編輯 |
+| Claude | ✅ 2026-12-28 | 未測 | **兩檔共十八案 3D 草模完成**，待使用者接手編輯 |
 | Codex | ✅ 2026-12-28 | 未測 | 平面完成，暫停 |
 | Cursor | ✅ 2026-12-28 | 未測 | 平面完成，暫停 |
 
@@ -42,7 +42,7 @@
 
 | AI | 作業中的文件（腳本、說明、平面圖） | 做完後移到（Dropbox） | 3dm |
 |---|---|---|---|
-| Claude | `docs/AI建模/Claude/` | `WIP_QTY_AI/_各家成果/Claude/`（**已移入**） | `WIP_QTY_AI/QTY_AI_Claude.3dm` |
+| Claude | `docs/AI建模/Claude/` | `WIP_QTY_AI/_各家成果/Claude/`（**已移入**） | `WIP_QTY_AI/QTY_AI_Claude_1.3dm`、`QTY_AI_Claude_2.3dm` |
 | Codex | `docs/AI建模/Codex/` | `WIP_QTY_AI/_各家成果/Codex/`（**已移入**） | `WIP_QTY_AI/QTY_AI_Codex.3dm` |
 | Cursor | `docs/AI建模/Cursor/` | `WIP_QTY_AI/_各家成果/Cursor/`（**已移入**） | `WIP_QTY_AI/QTY_AI_Cursor.3dm` |
 
@@ -62,7 +62,7 @@
 
 | 檔案 | 用途 | AI 可否修改 |
 |---|---|---|
-| `WIP_QTY_AI/QTY_AI_Claude.3dm`、`QTY_AI_Codex.3dm`、`QTY_AI_Cursor.3dm` | 三家都已存三案平面；Claude 另有九案 3D | 只能改自己那一份；使用者接手後不改 |
+| `WIP_QTY_AI/QTY_AI_Claude_1.3dm`、`QTY_AI_Claude_2.3dm`、`QTY_AI_Codex.3dm`、`QTY_AI_Cursor.3dm` | Codex、Cursor 是三案平面；Claude 兩檔各有九案 3D（`_1` 由使用者從 `QTY_AI_Claude.3dm` 改名） | 只能改自己那一份；使用者接手後不改 |
 | `WIP_QTY_AI/_各家成果/` | 各家做完平面後的文件與腳本 | 只能放入自己那一份，不看別家 |
 | `WIP_QTY_AI/QTY_AI_Modeling.3dm` | 空白範本：cm、公差 0.1、Rhino 9 | 不可，只供複製 |
 | `WIP_QTY_AI/Addition_Models_Proxy.3dm` | 代理家具、燈具、人物 | 不可，只讀 |
