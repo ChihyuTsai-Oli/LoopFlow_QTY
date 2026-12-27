@@ -13,13 +13,13 @@
 | 階段 | 狀態 |
 |---|---|
 | P1 文件與連線 | 任務書已定案；連線見下表 |
-| **P2 三家草模** | **進行中，目前只做平面**：Claude 完成並停在這裡；**輪到 Codex、Cursor 各做三案平面**。三家都不建 3D，等使用者看過平面再說 |
+| **P2 三家草模** | **進行中，目前只做平面**。Claude、Codex 各完成三案，Cursor 待做。三家都停在平面，等使用者看過再決定下一步。 |
 | P3 評選、P4 細部、P5 交回各產品 | 未開始 |
 
 | AI | Rhino 連線（家中） | Rhino 連線（公司） | 草模檔 |
 |---|---|---|---|
 | Claude | ✅ 2026-12-27 | 未測 | 平面完成，暫停 |
-| Codex | ✅ 2026-12-27 | 未測 | **待做平面** |
+| Codex | ✅ 2026-12-28 | 未測 | 平面完成，暫停 |
 | Cursor | 已連上，還沒實際讀過 Rhino；開工先測 `list_slots` | 未測 | **待做平面** |
 
 這兩張表由最後作業的 AI 更新。更細的經過看 [`建模紀錄.md`](./建模紀錄.md) 最上面一筆。
@@ -41,7 +41,7 @@
 | AI | 作業中的文件（腳本、說明、平面圖） | 做完後移到（Dropbox） | 3dm |
 |---|---|---|---|
 | Claude | `docs/AI建模/Claude/` | `WIP_QTY_AI/_各家成果/Claude/`（**已移入**） | `WIP_QTY_AI/QTY_AI_Claude.3dm` |
-| Codex | `docs/AI建模/Codex/` | `WIP_QTY_AI/_各家成果/Codex/` | `WIP_QTY_AI/QTY_AI_Codex.3dm` |
+| Codex | `docs/AI建模/Codex/` | `WIP_QTY_AI/_各家成果/Codex/`（已核對副本） | `WIP_QTY_AI/QTY_AI_Codex.3dm` |
 | Cursor | `docs/AI建模/Cursor/` | `WIP_QTY_AI/_各家成果/Cursor/` | `WIP_QTY_AI/QTY_AI_Cursor.3dm` |
 
 - 自己的資料夾還沒有就自行建立，**自己的文件全部放在裡面**，不要散放在別處。
@@ -60,7 +60,7 @@
 
 | 檔案 | 用途 | AI 可否修改 |
 |---|---|---|
-| `WIP_QTY_AI/QTY_AI_Claude.3dm`、`QTY_AI_Codex.3dm`、`QTY_AI_Cursor.3dm` | 三家草模，都已建立；Codex、Cursor 的目前是空白檔，由此開始 | 只能改自己那一份 |
+| `WIP_QTY_AI/QTY_AI_Claude.3dm`、`QTY_AI_Codex.3dm`、`QTY_AI_Cursor.3dm` | Claude、Codex 已存三案平面，Cursor 仍是空白檔 | 只能改自己那一份 |
 | `WIP_QTY_AI/_各家成果/` | 各家做完平面後的文件與腳本 | 只能放入自己那一份，不看別家 |
 | `WIP_QTY_AI/QTY_AI_Modeling.3dm` | 空白範本：cm、公差 0.1、Rhino 9 | 不可，只供複製 |
 | `WIP_QTY_AI/Addition_Models_Proxy.3dm` | 代理家具、燈具、人物 | 不可，只讀 |
